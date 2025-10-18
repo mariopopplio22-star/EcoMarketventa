@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoMarket - Contáctanos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>EcoMarket</h1>
+    
+  </header>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="productos.html">Productos</a>
+    <a href="novedades.html">Novedades</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="terminos.html">Términos</a>
+  </nav>
+
+  <main>
+    <section id="contacto">
+      <h2>Contáctanos</h2>
+      <p>¿Tienes dudas, sugerencias o deseas hacer un pedido especial? Escríbenos y te responderemos lo antes posible.</p>
+
+      <form class="form-container">
+        <label for="nombre" class="form-label">Nombre completo:</label><br>
+        <input type="text" id="nombre" name="nombre" class="form-control" required><br>
+
+        <label for="correo" class="form-label">Correo electrónico:</label><br>
+        <input type="email" id="correo" name="correo" class="form-control" required><br>
+
+        <label for="motivo" class="form-label">Motivo del mensaje:</label><br>
+        <select id="motivo" name="motivo" class="form-select">
+          <option value="consulta">Consulta general</option>
+          <option value="pedido">Pedido especial</option>
+          <option value="sugerencia">Sugerencia</option>
+          <option value="otro">Otro</option>
+        </select><br>
+
+        <label for="mensaje" class="form-label">Mensaje:</label><br>
+        <textarea id="mensaje" name="mensaje" rows="5" class="form-control" required></textarea><br>
+
+        <button type="submit" class="btn-enviar">Enviar mensaje</button>
+      </form>
+    </section>
+  </main>
+
+
+</body>
+</html>
